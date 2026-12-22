@@ -5,7 +5,7 @@ permalink: /seerr/privacy/
 ---
 # Privacy policy
 
-*Last updated 2026-12-04. [Change history](https://github.com/ScottCooper92/app-feedback/commits/main/docs/seerr/privacy/index.md).*
+*Last updated 2026-12-15. [Change history](https://github.com/ScottCooper92/app-feedback/commits/main/docs/seerr/privacy/index.md).*
 
 *Seerr Companion* ("the app") is an administration console for a Seerr, Jellyseerr or
 Overseerr server that you run. This policy describes what the app stores, where it sends it, and
@@ -81,8 +81,9 @@ two ways described above, and the phone-to-TV hand-off below, which stays on you
   This app (Settings on Android TV): which of the app's screens you open, and which action you take (approving a request,
   resolving an issue, saving a DVR instance, and so on). Both are the app's own fixed names
   ("requests", "request_moderated"), with at most a fixed category or a count as a detail (which kind of
-  action, which sign-in method, on/off, how many) — never an id, a title, a message, your server's address or
-  anyone's name. When a change you make on the server fails, that is reported too: the app's own
+  action, which sign-in method, why a sign-in failed as a fixed name such as "rejected" or "unreachable", on/off,
+  how many) — never an id, a title, a message, your server's address or anyone's name. When a change you
+  make on the server fails, that is reported too: the app's own
   name for the action, the HTTP and gRPC status codes of the failure, and the server's software
   (Overseerr, Jellyseerr or Seerr) and its version. PostHog's library also reports when the app
   is opened, sent to the background, installed or updated, with the app's version. Every event
